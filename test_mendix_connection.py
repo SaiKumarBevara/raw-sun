@@ -19,8 +19,8 @@ def test_connection():
     print(" " * 20 + "MENDIX API CONNECTION TEST")
     print("=" * 70)
     
-    # Your test email from the screenshot
-    test_email = "subashjs@lowcodelabs.in"
+    # Your test email
+    test_email = "bevarasaikumar121@gmail.com"
     
     print(f"\n✓ Testing URL: {MENDIX_API_URL}")
     print(f"✓ Testing with email: {test_email}")
